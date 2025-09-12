@@ -28,6 +28,7 @@
 "./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.o"
 "./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.o"
 "./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.o"
+<<<<<<< HEAD
 "./SeggerSystemView/FreeRTOSV11/SEGGER_SYSVIEW_Config_FreeRTOS.o"
 "./SeggerSystemView/FreeRTOSV11/SEGGER_SYSVIEW_FreeRTOS.o"
 "./SeggerSystemView/SEGGER/SEGGER_RTT.o"
@@ -38,3 +39,5 @@
 "./SeggerSystemView/SEGGER/Syscalls/SEGGER_RTT_Syscalls_IAR.o"
 "./SeggerSystemView/SEGGER/Syscalls/SEGGER_RTT_Syscalls_KEIL.o"
 "./SeggerSystemView/SEGGER/Syscalls/SEGGER_RTT_Syscalls_SES.o"
+=======
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e

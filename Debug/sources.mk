@@ -29,7 +29,10 @@ Core/FreeRTOS/portable/MemMang \
 Core/Src \
 Core/Startup \
 Drivers/STM32F1xx_HAL_Driver/Src \
+<<<<<<< HEAD
 SeggerSystemView/FreeRTOSV11 \
 SeggerSystemView/SEGGER \
 SeggerSystemView/SEGGER/Syscalls \
+=======
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e
 

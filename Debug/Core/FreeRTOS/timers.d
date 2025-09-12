@@ -1,5 +1,9 @@
 Core/FreeRTOS/timers.o: ../Core/FreeRTOS/timers.c \
+<<<<<<< HEAD
  D:/2_STM32/RTOS/systemview_test-master/Core/FreeRTOS/include/FreeRTOS.h \
+=======
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/FreeRTOS.h \
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e
  ../Core/Inc/FreeRTOSConfig.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h \
  ../Core/Inc/stm32f1xx_hal_conf.h \
@@ -25,6 +29,7 @@ Core/FreeRTOS/timers.o: ../Core/FreeRTOS/timers.c \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h \
+<<<<<<< HEAD
  D:/2_STM32/RTOS/systemview_test-master/SeggerSystemView/SEGGER/SEGGER_SYSVIEW.h \
  D:/2_STM32/RTOS/systemview_test-master/SeggerSystemView/SEGGER/SEGGER.h \
  D:/2_STM32/RTOS/systemview_test-master/SeggerSystemView/Config/Global.h \
@@ -43,6 +48,26 @@ Core/FreeRTOS/timers.o: ../Core/FreeRTOS/timers.c \
  D:/2_STM32/RTOS/systemview_test-master/Core/FreeRTOS/include/task.h \
  D:/2_STM32/RTOS/systemview_test-master/Core/FreeRTOS/include/timers.h
 D:/2_STM32/RTOS/systemview_test-master/Core/FreeRTOS/include/FreeRTOS.h:
+=======
+ D:/2_STM32/RTOS/rots_led/SeggerSystenView/SEGGER/SEGGER_SYSVIEW.h \
+ D:/2_STM32/RTOS/rots_led/SeggerSystenView/SEGGER/SEGGER.h \
+ D:/2_STM32/RTOS/rots_led/SeggerSystenView/Config/Global.h \
+ D:/2_STM32/RTOS/rots_led/SeggerSystenView/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
+ D:/2_STM32/RTOS/rots_led/SeggerSystenView/Config/SEGGER_SYSVIEW_Conf.h \
+ D:/2_STM32/RTOS/rots_led/SeggerSystenView/Config/SEGGER_RTT_Conf.h \
+ D:/2_STM32/RTOS/rots_led/SeggerSystenView/FreeRTOSV11/SEGGER_SYSVIEW_FreeRTOS.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/projdefs.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/portable.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/deprecated_definitions.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/portable/GCC/ARM_CM3/portmacro.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/mpu_wrappers.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/task.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/list.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/queue.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/task.h \
+ D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/timers.h
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/FreeRTOS.h:
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e
 ../Core/Inc/FreeRTOSConfig.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h:
 ../Core/Inc/stm32f1xx_hal_conf.h:
@@ -68,6 +93,7 @@ D:/2_STM32/RTOS/systemview_test-master/Core/FreeRTOS/include/FreeRTOS.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h:
+<<<<<<< HEAD
 D:/2_STM32/RTOS/systemview_test-master/SeggerSystemView/SEGGER/SEGGER_SYSVIEW.h:
 D:/2_STM32/RTOS/systemview_test-master/SeggerSystemView/SEGGER/SEGGER.h:
 D:/2_STM32/RTOS/systemview_test-master/SeggerSystemView/Config/Global.h:
@@ -85,3 +111,22 @@ D:/2_STM32/RTOS/systemview_test-master/Core/FreeRTOS/include/list.h:
 D:/2_STM32/RTOS/systemview_test-master/Core/FreeRTOS/include/queue.h:
 D:/2_STM32/RTOS/systemview_test-master/Core/FreeRTOS/include/task.h:
 D:/2_STM32/RTOS/systemview_test-master/Core/FreeRTOS/include/timers.h:
+=======
+D:/2_STM32/RTOS/rots_led/SeggerSystenView/SEGGER/SEGGER_SYSVIEW.h:
+D:/2_STM32/RTOS/rots_led/SeggerSystenView/SEGGER/SEGGER.h:
+D:/2_STM32/RTOS/rots_led/SeggerSystenView/Config/Global.h:
+D:/2_STM32/RTOS/rots_led/SeggerSystenView/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h:
+D:/2_STM32/RTOS/rots_led/SeggerSystenView/Config/SEGGER_SYSVIEW_Conf.h:
+D:/2_STM32/RTOS/rots_led/SeggerSystenView/Config/SEGGER_RTT_Conf.h:
+D:/2_STM32/RTOS/rots_led/SeggerSystenView/FreeRTOSV11/SEGGER_SYSVIEW_FreeRTOS.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/projdefs.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/portable.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/deprecated_definitions.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/portable/GCC/ARM_CM3/portmacro.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/mpu_wrappers.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/task.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/list.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/queue.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/task.h:
+D:/2_STM32/RTOS/rots_led/Core/FreeRTOS/include/timers.h:
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e

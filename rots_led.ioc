@@ -3,7 +3,10 @@ CAD.formats=
 CAD.pinconfig=
 CAD.provider=
 File.Version=6
+<<<<<<< HEAD
 GPIO.groupedBy=Group By Peripherals
+=======
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e
 KeepUserPlacement=false
 Mcu.CPN=STM32F103C8T6
 Mcu.Family=STM32F1
@@ -36,6 +39,10 @@ NVIC.PendSV_IRQn=true\:0\:0\:false\:false\:true\:false\:false\:false
 NVIC.PriorityGroup=NVIC_PRIORITYGROUP_4
 NVIC.SVCall_IRQn=true\:0\:0\:false\:false\:true\:false\:false\:false
 NVIC.SysTick_IRQn=true\:15\:0\:false\:false\:true\:false\:true\:false
+<<<<<<< HEAD
+=======
+NVIC.TIM1_UP_IRQn=true\:15\:0\:false\:false\:true\:false\:true\:true
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e
 NVIC.TimeBase=TIM1_UP_IRQn
 NVIC.TimeBaseIP=TIM1
 NVIC.UsageFault_IRQn=true\:0\:0\:false\:false\:true\:false\:false\:false
@@ -54,7 +61,10 @@ PD1-OSC_OUT.Signal=RCC_OSC_OUT
 PinOutPanel.RotationAngle=0
 ProjectManager.AskForMigrate=true
 ProjectManager.BackupPrevious=false
+<<<<<<< HEAD
 ProjectManager.CompilerLinker=GCC
+=======
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e
 ProjectManager.CompilerOptimize=6
 ProjectManager.ComputerToolchain=false
 ProjectManager.CoupleFile=false
@@ -83,7 +93,11 @@ ProjectManager.ToolChainLocation=
 ProjectManager.UAScriptAfterPath=
 ProjectManager.UAScriptBeforePath=
 ProjectManager.UnderRoot=true
+<<<<<<< HEAD
 ProjectManager.functionlistsort=1-SystemClock_Config-RCC-false-HAL-false,2-MX_GPIO_Init-GPIO-false-HAL-true
+=======
+ProjectManager.functionlistsort=1-SystemClock_Config-RCC-false-HAL-false
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e
 RCC.ADCFreqValue=36000000
 RCC.AHBFreq_Value=72000000
 RCC.APB1CLKDivider=RCC_HCLK_DIV2
@@ -108,4 +122,8 @@ RCC.VCOOutput2Freq_Value=8000000
 VP_SYS_VS_tim1.Mode=TIM1
 VP_SYS_VS_tim1.Signal=SYS_VS_tim1
 board=custom
+<<<<<<< HEAD
 isbadioc=true
+=======
+isbadioc=false
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e

@@ -9,9 +9,12 @@ RM := rm -rf
 
 # All of the sources participating in the build are defined here
 -include sources.mk
+<<<<<<< HEAD
 -include SeggerSystemView/SEGGER/Syscalls/subdir.mk
 -include SeggerSystemView/SEGGER/subdir.mk
 -include SeggerSystemView/FreeRTOSV11/subdir.mk
+=======
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e
 -include Drivers/STM32F1xx_HAL_Driver/Src/subdir.mk
 -include Core/Startup/subdir.mk
 -include Core/Src/subdir.mk
@@ -69,8 +72,13 @@ all: main-build
 main-build: rots_led.elf secondary-outputs
 
 # Tool invocations
+<<<<<<< HEAD
 rots_led.elf rots_led.map: $(OBJS) $(USER_OBJS) D:\2_STM32\RTOS\systemview_test-master\STM32F103C8TX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
 	arm-none-eabi-gcc -o "rots_led.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m3 -T"D:\2_STM32\RTOS\systemview_test-master\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="rots_led.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+=======
+rots_led.elf rots_led.map: $(OBJS) $(USER_OBJS) D:\2_STM32\RTOS\rots_led\STM32F103C8TX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "rots_led.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m3 -T"D:\2_STM32\RTOS\rots_led\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="rots_led.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+>>>>>>> 6f8c9d49d6973d50422519d7e1cb8794cd0ed76e
 	@echo 'Finished building target: $@'
 	@echo ' '
 
